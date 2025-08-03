@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <p>Hello Jani</p>
+    <h1>Umar gUL</h1>
+    <button onclick="clickMe()">Click me</button>
+    <p id="greeting">Salaam Jani</p>
+    <p class="intro">Mai ho para</p>
+
+    <script>
+      let allPara = document.getElementsByTagName("p");
+      console.log(allPara[0].textContent);
+      allPara[0].innerHTML = 'Good morning'
+      console.log(allPara[0].textContent);
+      
+
+      let greeting = document.getElementById("greeting")
+      console.log(greeting.textContent);
+      greeting.innerHTML = 'Salam Jani kaise ho!'
+
+     let intro = document.getElementsByClassName("intro")
+     console.log(intro[0].textContent);
+     intro[0].style.color = 'gray'
+     intro[0].innerHTML = 'Umar Gul'
+
+     let para = document.querySelector('p')
+     console.log(para.textContent);
+
+     let alPara = document.querySelectorAll("p")
+     console.log(alPara.textContent);
+
+     // Texts Change
+     let heading = document.querySelector("h1")
+     heading.textContent = "Document Object Model"
+     console.log(heading.textContent);
+     heading.style.color = 'blue'
+
+     // Create new Element
+    
+     let newElmnt = document.createElement('div')
+     newElmnt.textContent = "Naya Element banaya !"
+     document.body.appendChild(newElmnt)
+
+
+     // Remove Element
+    //  newElmnt.remove()
+       let isRed = true
+    function clickMe() {
+        document.querySelector("h1").textContent = "Mai Ho Document Object Model"
+        document.querySelector("h1").style.color = 'red'
+        //  heading.textContent = "Document Object Model"
+         if(isRed){
+            heading.style.color = 'red'
+         }
+         else{
+            heading.style.color = 'blue'
+         }
+
+         isRed = !isRed
+         document.querySelector('button').style.backgroundColor = 'black'
+         document.querySelector('button').style.color = 'White'
+    }
+    document.querySelector('button').style.borderRadius = '6px'
+    document.querySelector('button').style.fontSize = '20px'
+     
+    </script>
+  </body>
+</html>

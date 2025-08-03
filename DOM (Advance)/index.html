@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>advance dom</title>
+</head>
+<body>
+    <div id="container">
+        <p class="para">Salam Jani</p>
+        <p class="para"> Kaise ho</p>
+        <input id="name" type="text" placeholder="Enter name">
+    </div>
+         
+    <div class="box" >Box</div>
+
+    <div class="info"><b>Hello</b>World</div>
+    <button onclick="boxStyle()">Style Box</button>
+    <script>
+        let container = document.getElementById('container')
+        let children = container.children
+        console.log(children);
+
+        // First Element
+        let firstP = container.firstElementChild
+        console.log(firstP.textContent);
+
+        //Parent Element
+        let parent = firstP.parentElement
+        console.log(parent);
+
+        //Next Sibling 
+        let next = firstP.nextElementSibling
+        // next.innerHTML = 'How are you'
+        console.log(next.textContent);
+
+        //Previous Sibling
+        let Previous = next.previousElementSibling
+        console.log(Previous);
+
+        let one = document.querySelector('.para')
+        console.log(one);
+
+        let allElmnt = document.querySelectorAll('.para')
+        console.log(allElmnt);
+
+
+        //Create new Element
+        let newDiv = document.createElement('div')
+        newDiv.textContent = 'Naya div wala element'
+        document.body.appendChild(newDiv)
+        newDiv.style.color = 'green'
+
+
+        //Remove Element
+        // newDiv.remove()
+
+
+        //Replace Element
+        let old = document.createElement('h1')
+        old.textContent = 'Old Element'
+        document.body.appendChild(old)
+        console.log(old);
+        old.replaceWith(newDiv)
+
+        let oldElmnt = document.querySelector('.para')
+        newDiv.replaceWith(oldElmnt)
+        console.log(oldElmnt);
+
+
+        //Attribute Control
+        let input = document.getElementById('name')
+        let ph = input.getAttribute("placeholder")
+        console.log(ph);
+
+        //Set Attribute
+        input.setAttribute('placeholder', 'Type your name')
+
+
+        // Remove Attribute
+        // input.removeAttribute("placeholder")
+
+        //Check 
+        let has = input.hasAttribute("placeholder")
+        console.log(has);
+
+
+        // Styling via JS
+         function boxStyle () {
+
+             let box = document.querySelector('.box')
+             box.style.backgroundColor = 'black'
+             box.style.color = 'red'
+             box.style.fontSize = '20px'
+             box.style.padding = '20px'
+             box.style.borderRadius = '10px'
+            }
+
+
+            //innerText
+            let info = document.querySelector('.info')
+            console.log(info.textContent);
+            console.log(info.innerHTML);
+            console.log(info.innerText);
+            
+            
+    </script>
+</body>
+</html>

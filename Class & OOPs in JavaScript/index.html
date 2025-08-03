@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Class & OOPs in javaScript</h2>
+    <!-- <script src="app.js"></script> -->
+
+    <script>
+      // Object
+      let car = {
+        brand: "Toyota",
+        model: "Camry",
+        start: function () {
+          console.log(`The Car is starting `);
+        },
+      };
+      car.start();
+      console.log(car.start());
+
+      // Class
+      class Car {
+        constructor(brand, model) {
+          this.brand = brand;
+          this.model = model;
+        }
+        start() {
+          console.log(`The ${this.brand} ${this.model} Car is starting`);
+        }
+      }
+      let myCar = new Car("TOYOTA", "CAMRY");
+      myCar.start();
+
+      class Person {
+        constructor(name, age) {
+          this.name = name;
+          this.age = age;
+        }
+        speak() {
+          console.log(`Hello I am ${this.name} I am ${this.age} year old`);
+        }
+      }
+      const data = new Person("Umar", 24);
+      data.speak();
+
+      // Inheretence
+      class Animal {
+        speak() {
+          console.log('Animals can speakink');
+          
+        }
+      }
+      class Dog extends Animal {
+        bark() {
+          console.log("Dogs are barking");
+          
+        }
+      }
+
+      class Birds extends Animal {
+        fly() {
+          console.log("All the birds are flying");
+          
+        }
+      }
+      // const myAnimal = new Animal()
+      // myAnimal.speak()
+      
+      const myDog = new Dog()
+      myDog.bark()
+      myDog.speak()
+    
+      
+    </script>
+  </body>
+</html>

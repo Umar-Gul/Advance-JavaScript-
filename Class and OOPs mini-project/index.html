@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mini-project</title>
+</head>
+<body>
+    <h2>Class and OOP Mini-Project</h2>
+
+    <!-- <script src="app.js"></script> -->
+    <script>
+        class User {
+            #password
+            constructor(username, email, password) {
+                this.username = username;
+                this.email = email;
+                this.password = password
+            }
+            logIn(inputpass){
+                if(inputpass === this.#password) {
+                  console.log(`${this.username} successfully logged in`);
+                  
+                }else {
+                    console.log('Incorrect password');
+                    
+                }
+            }
+            userInfo() {
+                return` Username: ${this.username} Email: ${this.email} Password: ${this.password} `
+
+            }
+
+        }
+
+        const userData = new User("Umar Gul", "Umar@gmail.com", 1223)
+        userData.logIn()
+        userData.logIn(1234)
+        console.log(userData.userInfo());
+        
+    </script>
+    
+</body>
+</html>
